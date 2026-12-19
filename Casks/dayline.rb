@@ -1,6 +1,6 @@
 cask "dayline" do
-  version "0.2.11"
-  sha256 "49da025a1ef267a79f768674f4d9efcbe6672e112b11614c8387e851d6cd02c7"
+  version "0.2.13"
+  sha256 "2f7db51d1cc36de851feda68368ef2c21a1af57aaa9eb598ef135d9296930a2d"
 
   url "https://github.com/robin-liquidium/dayline/releases/download/v#{version}/Dayline-#{version}.dmg"
   name "Dayline"
